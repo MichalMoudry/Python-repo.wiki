@@ -1,6 +1,7 @@
 Wiki for repository containing python files.
-
-# Useful links
+## Wiki contents
+- [Visual Studio Code python configuration](https://github.com/MichalMoudry/Python-repo/wiki/VS-Code-python-configuration)
+## Useful links
 - [Python.org](https://www.python.org/)
 - [Python language reference](https://docs.python.org/3/reference/index.html)
 - [Python extension for Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=ms-python.python)
