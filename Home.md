@@ -1,5 +1,5 @@
-# Python-repo
-Repository for python school files.
+# Python-repo Wiki
+Wiki for repository containing python files.
 
 # Useful links
 - [Python.org](https://www.python.org/)
