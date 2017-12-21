@@ -1,4 +1,3 @@
-# Python-repo Wiki
 Wiki for repository containing python files.
 
 # Useful links
